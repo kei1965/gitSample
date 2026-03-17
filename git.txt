@@ -1,9 +1,28 @@
-1.フォルダ作成
+git 1.フォルダ作成
 2.Git　bash起動
 3.1.で作成したフォルダへ移動
 4.git init ⇒フォルダをGitリポジトリに設定
 5.ファイルの作成⇒履歴を追跡させるファイル
 6.git add <file>.. 又は　git add . ⇒インデックスに登録
-7.git commit -m "<コメント>" ⇒　コミットする
+7.git commit -m "<コメント>" ⇒　コミットする ⇒更新した後には6.を実行する後,7.を実行　⇒　取り消す場合は　git restore ファイル名
 8.git log ⇒　変更履歴
 	
+ロック確認:ls -la .git/index.lock
+rm -f .git/index.lock
+
+
+
+ローカル　リポジトリ
+1.GitHubにログイン PW:1Fb1492603kh@
+2.右上「+」⇒New repository
+3.repository nameを入力
+4.Add a README file は手元ではすでにGit管理しているのなら基本チェックはしない
+5.Create　repository
+6.接続：git remoto add rogin https://github.com/kei1965/gitsample.git
+7.git branch -M main
+8.git push -u origin main
+9.GitHubへ接続、"Authorize git-ecosystem"をクリック
+10.GitHubでのログ確認方法⇒"Code"⇒"commit"
+
+
+
