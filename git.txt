@@ -25,4 +25,39 @@ rm -f .git/index.lock
 10.GitHubでのログ確認方法⇒"Code"⇒"commit"
 
 
+今後の更新
+git add git.txt
+git commit -m "Update git.txt"
+git push origin main
+$ git commit -m ”こうしん"
+> git pusu origin main
+> it remoto add rogin https://github.com/kei1965/gitsample.git
+> git buranch -M main
+> git push -u origin main
+> git commit -m ”こうしん"
+git pusu origin main
+it remoto add rogin https://github.com/kei1965/gitsample.git
+
+git buranch -M main
+git push -u origin main
+[main ce020bd] ”こうしん git pusu origin main it remoto add rogin https://github.com/kei1965/gitsample.git
+ 1 file changed, 22 insertions(+), 3 deletions(-)
+git: 'pusu' is not a git command. See 'git --help'.
+
+The most similar command is
+        push
+bash: it: command not found
+git: 'buranch' is not a git command. See 'git --help'.
+
+The most similar command is
+        branch
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 1.01 KiB | 517.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/kei1965/gitSample.git
+   fe7bf31..ce020bd  main -> main
+branch 'main' set up to track 'origin/main'.
 
